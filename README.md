@@ -1,19 +1,13 @@
-# Weijie Liu · 刘炜杰
+[![Weijie Liu — Personal website](profile-assets/banner-en.png)](https://bui1dmysea.github.io/?lang=en)
 
-Senior NLP Algorithm Engineer at **TAL Education Group**.
-
-[中文](README.zh-CN.md) · [Website](https://bui1dmysea.github.io/) · [Email](mailto:bui1dmysea@163.com)
-
-**Research:** Search & Recommendation. Interests: Generative Retrieval and Discriminative Reranking.
+[中文](README.zh-CN.md) · **[Personal website ↗](https://bui1dmysea.github.io/?lang=en)** · [Contact](mailto:bui1dmysea@163.com)
 
 ## Experience — TAL
 
-| Period | Focus |
-| --- | --- |
-| 2026.12–present | CTR prediction & learning behavior modeling; DSR research |
-| 2026.06–10 | End-to-end multimodal retrieval and ranking |
-| 2026.01–07 | Multi-task ranking and LLM-assisted labeling |
-| 2025.07–11 | Learning-to-rank and reproducible evaluation |
+- **2026.12–present** · CTR prediction & learning behavior modeling; DSR research
+- **2026.06–10** · End-to-end multimodal retrieval and ranking
+- **2026.01–07** · Multi-task ranking and LLM-assisted labeling
+- **2025.07–11** · Learning-to-rank and reproducible evaluation
 
 ## Research
 
