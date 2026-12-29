@@ -1,19 +1,13 @@
-# 刘炜杰 · Weijie Liu
+[![刘炜杰 — Personal website](profile-assets/banner-zh.png)](https://bui1dmysea.github.io/?lang=zh)
 
-好未来（TAL）**高级自然语言算法工程师**。
-
-[English](README.md) · [个人主页](https://bui1dmysea.github.io/?lang=zh) · [联系邮箱](mailto:bui1dmysea@163.com)
-
-**研究方向：** 搜索与推荐，关注生成式召回、判别式精排。
+[English](README.md) · **[个人主页 ↗](https://bui1dmysea.github.io/?lang=zh)** · [联系邮箱](mailto:bui1dmysea@163.com)
 
 ## TAL 工作经历
 
-| 时间 | 方向 |
-| --- | --- |
-| 2026.12–至今 | CTR 预测与学习行为建模，DSR 研究 |
-| 2026.06–10 | 多模态召回、粗排、精排联合优化 |
-| 2026.01–07 | 多任务排序与大模型辅助标注 |
-| 2025.07–11 | Learning to Rank 与可复现评测 |
+- **2026.12–至今** · CTR 预测与学习行为建模，DSR 研究
+- **2026.06–10** · 多模态召回、粗排、精排联合优化
+- **2026.01–07** · 多任务排序与大模型辅助标注
+- **2025.07–11** · Learning to Rank 与可复现评测
 
 ## 学术研究
 
